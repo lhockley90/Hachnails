@@ -1,0 +1,20 @@
+{
+  "name": "Nails by Hach",
+  "short_name": "Nails by Hach",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6f3",
+  "theme_color": "#3a222e",
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

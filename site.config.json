@@ -1,0 +1,34 @@
+{
+  "_readme": "Single source of truth for the Nails by Hach website. Edit, then run: node tools/build.mjs",
+
+  "siteUrl": "https://nailsbyhach.aiengineered.co.uk",
+  "indexNowKey": "4f1c9a7e2b6d4c8e9a0b3d5f7e1c2a64",
+  "preview": true,
+
+  "supabaseUrl": "https://areugkrecpsgygndplfk.supabase.co",
+  "supabaseKey": "sb_publishable_FUYkz8NwJzMi-GhKAGAhOw_YgXC3xy2",
+
+  "salon": {
+    "name": "Nails by Hach",
+    "alternateName": "nailsbyhach",
+    "owner": "Rachel Keating",
+    "ownerFirst": "Rachel",
+    "street": "",
+    "town": "Northampton",
+    "county": "Northamptonshire",
+    "postcode": "",
+    "country": "GB",
+    "addressNote": "Rachel sends the address with your booking confirmation",
+    "phone": "",
+    "email": "",
+    "instagram": "https://www.instagram.com/nailsbyhach_/",
+    "instagramHandle": "nailsbyhach_",
+    "instagramDm": "https://ig.me/m/nailsbyhach_",
+    "areas": ["Kingsthorpe", "Duston", "Abington", "Weston Favell", "Wootton", "Moulton", "Hunsbury", "Spinney Hill"]
+  },
+
+  "hours": null,
+  "hoursNote": "By appointment, including evenings and Saturdays.",
+
+  "circleOffer": "Cancellation slots, offers and a birthday treat, sent by Rachel. No spam, leave any time."
+}
