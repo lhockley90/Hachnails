@@ -53,7 +53,7 @@ A sender runs every 5 minutes. Templates are editable in the dashboard. The patc
    - SMS: Twilio account, then `HACH_TWILIO_SID`, `HACH_TWILIO_TOKEN`, `HACH_TWILIO_FROM` (`NailsByHach` or a +44 number).
    - Set Rachel's alert email or mobile in Dashboard > Settings > Messages.
 5. **Calendar**: Dashboard > Diary > "Add to iPhone calendar" on Rachel's phone.
-6. **Domain**: `nailsbyhach.aiengineered.co.uk` (Cloudflare CNAME `nailsbyhach` to `cname.vercel-dns.com`, DNS only).
+6. **Domain**: `nailsbyhach.aiengineered.co.uk` (Cloudflare CNAME `nailsbyhach` to `bc4323f22b79ab03.vercel-dns-017.com`, DNS only, grey cloud).
    For her own domain later: add it to the Vercel project, set `siteUrl` in `site.config.json`, run
    `node tools/build.mjs`, and update "Website address used in messages" in Dashboard > Settings.
 7. **Switch on Google**: set `"preview": false` in `site.config.json`, run `node tools/build.mjs`, commit. This removes
